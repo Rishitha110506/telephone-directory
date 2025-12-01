@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch MainFile",
+      "request": "launch",
+      "mainClass": "TDHashProject.MainFile",
+      "console": "integratedTerminal"
+    },
+    {
+      "type": "java",
+      "name": "Launch Homepage",
+      "request": "launch",
+      "mainClass": "TDHashProject.homepage",
+      "console": "integratedTerminal"
+    }
+  ]
+}
